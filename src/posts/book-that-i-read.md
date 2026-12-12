@@ -3,7 +3,6 @@ title: 3 Books That I Am Reading Right Now
 description: Why I swapped Shorts for books, and what three very different books are teaching me.
 date: 2026-12-12
 topic: Personal
-image: /assets/posts/site-logo-card.png
 draft: false
 ---
 

@@ -60,6 +60,8 @@ Write your post in Markdown.
 You can use links, images, lists, tables, block quotes, and fenced code blocks.
 ```
 
+Link previews on X and other sites use the post’s `image` (about 1200 × 630, under `src/assets/posts/`). Posts without one use the site logo card, `src/assets/posts/site-logo-card.png`, set in `src/posts/posts.11tydata.js`. Other pages use the profile photo.
+
 Preview unpublished writing with `npm run preview:drafts`, then open `http://localhost:8081/blog/`. Draft previews go to `_drafts/`, separate from production, and include a visible banner and `noindex` metadata. The included welcome note is an editable draft, not a published article.
 
 When a post is ready, change `draft` to `false` and set the intended publication date. A normal build excludes drafts and dates in the future. Its URL will be `/blog/your-post-title/`; the homepage, archive, RSS feed, and sitemap update automatically. Future posts appear only after a build on or after their date; there is no scheduled publishing job. Rebuild production after changing a published post back to draft, so stale generated files are cleared.
@@ -87,7 +89,7 @@ The previous homepage is preserved at `/demos/image-classifier.html`. The existi
 
 ## Design and assets
 
-The layout takes inspiration from [Songlin Yang’s website](https://sustcsonglin.github.io/), with original templates and styling. The palette is white and black with phthalo green (`#123524`). Green appears in headings, emphasized bio text, contact icons, links, and the active tab. A solid green PhD contact banner and pale green research/writing panels give the color more presence while keeping the page background white. A lighter green tint (`#85c9a7`) keeps accents readable in the optional dark theme. White is the default. The portrait is Erland’s supplied `DSC_6832 4x6.jpg`, copied to `src/assets/profile.jpg` at its original 2000 × 2800 resolution. The same image is used for social previews. DM Sans and Manrope load from Google Fonts with system-font fallbacks. There are no analytics or tracking scripts. The selected color theme is stored locally in the visitor’s browser.
+The layout takes inspiration from [Songlin Yang’s website](https://sustcsonglin.github.io/), with original templates and styling. The palette is white and black with phthalo green (`#123524`). Green appears in headings, emphasized bio text, contact icons, links, and the active tab. A solid green PhD contact banner and pale green research/writing panels give the color more presence while keeping the page background white. A lighter green tint (`#85c9a7`) keeps accents readable in the optional dark theme. White is the default. The portrait is Erland’s supplied `DSC_6832 4x6.jpg`, copied to `src/assets/profile.jpg` at its original 2000 × 2800 resolution. The same image is used for social previews of pages other than blog posts. DM Sans and Manrope load from Google Fonts with system-font fallbacks. There are no analytics or tracking scripts. The selected color theme is stored locally in the visitor’s browser.
 
 Blog bylines and feed authors use `site.blogAuthor` (Erland Hilman Fuadi (Edd)); publication author names use the academic name. The header and footer use compact green icons for email, Google Scholar, GitHub, LinkedIn, Twitter/X, and blog RSS, with accessible labels and hover titles.
 

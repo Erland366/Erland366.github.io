@@ -1,9 +1,9 @@
 ---
 title: Why I still want to do a PhD
 description: Daily life
-date: 2026-10-10
+date: 2026-12-20
 topic: Personal
-draft: true
+draft: false
 ---
 Recently, there has been a debate about whether people should continue doing a PhD or not. Which is....not really a good feeling for me, who wants to apply for a PhD in this cycle. It is not that I am not being consistent, you know? It is just that now there is a new perspective from other people that I have to consider as well, right? A PhD is going to be 4 years, potentially 5 years! And I cannot back down if I commit to doing a PhD (well...I can still back down, etc., but still...). I love research, of course, and a PhD would enhance my skills and knowledge of how to do research. But in recent days, AI research in academia has just....been weird. It keeps getting overshadowed by big companies like OpenAI and Anthropic...well, of course, research is not about something that "can be commercialized" (e.g., it does not have to be useful for the current frontier model)...but I prefer to do my research for that. I like the racing game that we have right now, and I want to be in the front as well!
 
